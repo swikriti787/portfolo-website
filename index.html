@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header"><div class="logo">Jane</div>
+    <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav></header>
+
+<main class="main">
+    <section class="hero" id="#hero">
+   <img src="jane-austin.png" alt="Profile Picture">
+    <h3>Hi, I'm Jane Austen</h3>
+    <p>Frontend Developer</p>
+  </section>
+    <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a frontend developer with a passion for creating clean, responsive web experiences. 
+        Currently working at Programiz, I specialize in HTML, CSS, JavaScript, and React. 
+        I also have a strong background in UI/UX design, working with tools like Figma to bring intuitive 
+        and visually appealing interfaces to life.
+    </p>
+</section>
+    
+    <section class="blogs" id="blogs">
+        <h2>Blogs</h2>
+        <div class="card-row">
+            <div class="card">
+                <img src="flexbox.png" alt="Understanding Flexbox in CSS" />
+                <h3>Understanding Flexbox in CSS</h3>
+                <p>freeCodeCamp</p>
+                <button>Read</button>
+            </div>
+
+            <div class="card">
+                <img src="responsive-design.png" alt="Mastering Responsive Design" />
+                <h3>Mastering Responsive Design</h3>
+                <p>Medium</p>
+                <button>Read</button>
+            </div>
+
+            <div class="card">
+                <img src="advanced-grid.png" alt="Advanced CSS Grid Techniques" />
+                <h3>Advanced CSS Grid Techniques</h3>
+                <p>Programiz Blogs</p>
+                <button>Read</button>
+            </div>
+        </div>
+    </section>
+    <section class="projects">
+        <h2> Projects </h2>
+        <div class="projects-grid">
+            <div class=" primary-card projects-card">
+                <img src="shopease.png" alt="Project Image">
+                <h3>ShopEase</h3>
+                <p>ShopEase is a fully responsive and interactive e-commerce platform that offers a seamless
+                    shopping experience. It features product listings, shopping cart functionality, secure checkout,
+                    product filtering, and user reviews. With an integrated payment gateway, it provides users with
+                    a secure and efficient way to shop online. Built using modern web technologies and best
+                    practices.</p>
+                <div class="tech-tag-list">
+                    <div>HTML</div>
+                    <div>CSS</div>
+                    <div>JavaScript</div>
+                    <div>API Integration</div>
+                    <div>Payment Gateway</div>
+                </div>
+                <a href="#">Visit Site</a>
+            </div>
+            <div class="projects-card">
+                <img src="smoothie.png" alt="Project Image">
+                <h3>Smoothie Hub</h3>
+                <p>A vibrant website featuring a collection of smoothie recipes for health-conscious individuals.</p>
+                <a href="#">Visit Site</a>
+            </div>
+            <div class="projects-card">
+                <img src="bakery.png" alt="Project Image">
+                <h3>BakeItEasy</h3>
+                <p>A baking recipe website that showcases step-by-step guides for home bakers.</p>
+                <a href="#">Visit Site</a>
+            </div>
+            <div class="projects-card">
+                <img src="meal.png" alt="Project Image">
+                <h3>QuickFit Meals</h3>
+                <p>An easy-to-use site that provides quick and healthy meal ideas for people on the go.</p>
+                <a href="#">Visit Site</a>
+            </div>
+            <div class="projects-card">
+                <img src="travel.png" alt="Project Image">
+                <h3>TravelShots</h3>
+                <p>A photography portfolio that highlights unique travel destinations through stunning images.</p>
+                <a href="#">Visit Site</a>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+         <div class="contact-form-container">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <div class="form-row">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"/>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="your@email.com"
+                    />
+            </div>
+            </div>
+
+            <div class="form-group">
+            <label for="reason">Contact Reason</label>
+            <select id="reason" name="reason">
+                <option value="work">Networking</option>
+                <option value="work">Freelance</option>
+                <option value="work">Collaboration</option>
+                <option value="support">Mentorship</option>
+                <option value="feedback">Feedback</option>
+            </select>
+            </div>
+
+            <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Enter your message here."
+                style="height: 100px"
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p class="footer-text">Made with <span class="heart">❤️</span> by Jane</p>
+  <div class="footer-logos">
+    <a href="https://github.com" target="_blank">
+      <img src="github-logo.png" alt="GitHub" />
+    </a>
+    <a href="https://linkedin.com" target="_blank">
+      <img src="linkden-logo.png" alt="LinkedIn" />
+    </a>
+    <a href="swikriti12@gmail.com">
+      <img src="gmail-logo.png" alt="Gmail" />
+    </a>
+  </div></footer>
+</body>
+</html>

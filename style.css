@@ -1,0 +1,446 @@
+/* Import Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Euclid+Circular+A:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Galdeano&display=swap");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Euclid Circular A', sans-serif;
+}
+
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Style header and footer */
+.header,
+.footer {
+    background-color: #2c2e48;
+    color: white;
+    min-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style sections */
+.main>section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 80px;
+    gap: 32px;
+}
+
+/* Alternate section background colors */
+.main section:nth-child(odd) {
+    background-color: #c6b6d7;
+}
+
+.main section:nth-child(even) {
+    background-color: #efefef;
+}
+.header {
+    display: flex;
+    padding: 10px min(5vw, 300px);
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 32px;
+    font-weight: 400;
+    font-family: Galdeano, sans-serif;
+    color: white;
+}
+.nav {
+    display: flex;
+    gap: 24px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+section.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 500px;
+  text-align: center;
+}
+
+section.hero img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 2px solid white;
+}
+
+section.hero h3 {
+  font-size: 32px;
+  font-weight: 600;
+  color: #25265e;
+}
+
+section.hero p {
+
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 400;
+  color: #25265e;
+  text-transform: uppercase;
+}
+section.about {
+    display: flex;
+    flex-direction: column;
+    padding: min(10vw, 160px) min(10vw, 120px);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+/* section h2 {
+    color: #25265e;
+    font-size: 32px; 
+    font-weight: 600; 
+    text-align: center; 
+}
+
+section p {
+    color: #25265e;
+    font-size: 18px;
+    font-weight: 300;
+} */
+.blogs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    padding: 80px;
+    text-align: center;
+    background-color: #d1c4e9;    
+}
+
+/* Card Container */
+.card-row {
+    display: flex;
+    flex-wrap: wrap;    
+    justify-content: center;   
+    gap: 20px;
+    margin: 40px auto;    
+    padding: 0 20px;    
+    max-width: 1200px;
+}
+
+/* Blog card styling */
+.card {
+    background-color: white;
+    border-radius: 8px;    /* Rounded corners */
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.1);    /* Subtle shadow */
+    width: 300px;    /* Fixed width */
+    text-align: center;
+    display: flex;
+    flex-direction: column;    /* Stack content vertically */
+    gap: 4px;    /* Small gap between content */
+    align-items: center;
+    padding: 24px 0;    /* Adds padding */
+}
+
+/* Blog card image */
+.card img {
+    border-radius: 50%;    /* Circular image */
+    width: 192px;
+    height: 192px;
+    object-fit: cover;    /* Ensures image fits the circle */
+    margin-bottom: 16px;    /* Space below the image */
+}
+
+/* Blog card title */
+.card h3 {
+    color: #25265e;
+    font-weight: 700;
+    font-size: max(1vw, 18px);
+    text-decoration: none;
+}
+
+/* Blog card source */
+.card p {
+    font-size: 1rem;
+    color: #444576;
+}
+
+/* Read button */
+.card button {
+    padding: 8px 30px;
+    background-color: #0556f3;    /* Button background color */
+    color: white;    /* Button text color */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 24px;
+}
+
+/* Button hover effect */
+.card button:hover {
+    background-color: #6c6ce5;    /* Button color on hover */
+}
+.projects-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+/* Style cards */
+.projects-grid > div {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.primary-card {
+    grid-area: 1 / 1 / 3 / 2;
+}
+
+/* Flex layout */
+.tech-tag-list {
+    display: flex;
+    gap: 10px;
+}
+
+/* Style tags */
+.tech-tag-list > div {
+    background-color: #f3f3f3;
+    color: #49497e;
+    font-size: 0.8rem;
+    border-radius: 5px;
+    padding: 4px 4px;
+}
+
+/* Style images */
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Style headings */
+h3 {
+    color: #25265e;
+    font-size: 1.5rem;
+    font-weight: 550;
+}
+
+/* Style paragraphs */
+p {
+    font-size: 16px;
+}
+
+/* Style links */
+a {
+    color: #0556f3;
+    font-weight: medium;
+    text-decoration: none;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .projects-grid {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .tech-tag-list,
+    .projects-card p {
+        display: none;
+    }
+
+    .projects-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }    
+}
+.contact {
+    padding: 80px;
+}
+
+.contact-form-container {
+    border-radius: 12px;
+    width: 100%;
+    max-width: 1180px;
+}
+
+.contact h2 {
+    margin-bottom: 32px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 30px;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 18px;
+    color: #25265e;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    height: 42px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #25265e;
+}
+
+.form-group textarea {
+    height: auto;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a0a0b0;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #c6b8f5;
+    outline: none;
+}
+
+.submit-btn {
+    display: block;
+    padding: 8px 30px;
+    background-color: #0556f3;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    margin-left: auto;
+}
+
+.submit-btn:hover {
+    background-color: #7e58cc;
+}
+
+
+@media (max-width: 380px) {
+    .form-row {
+        flex-direction: column;
+       
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        
+    }
+
+    .contact-form-container {
+        padding: 20px;
+        margin: 0 20px;
+        
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .submit-btn {
+        width: 100%;
+        /* Submit button takes full width */
+        margin-left: 0;
+        /* Remove auto left margin */
+    }
+}
+
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        /* Ensure input fields take full width */
+    }
+
+    .contact-form-container {
+        padding: 20px;
+        /* Reduced padding for smaller screens */
+    }
+
+    h1 {
+        font-size: 20px;
+        
+    }
+
+    .submit-btn {
+        width: 100%;
+        margin-left: 0;
+       
+    }
+}
+.footer {
+    background-color: #2c2e48;
+    text-align: center;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    /* Increased left and right padding */
+}
+
+.footer-text {
+    font-size: 16px;
+    margin: 0;
+}
+
+.heart {
+    color: red;
+}
+
+.footer-logos {
+    display: flex;
+    gap: 10px;
+    color: inherit;
+}
+
+.footer-logos img {
+    width: 20px;
+    height: 20px;
+}
